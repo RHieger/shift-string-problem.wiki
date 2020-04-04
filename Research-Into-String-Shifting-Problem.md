@@ -12,6 +12,7 @@
 
 ### [for...of -JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of)  
 
+### [String.fromCharCode() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/fromCharCode)  
 
 ***
 
